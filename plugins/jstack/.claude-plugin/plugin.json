@@ -1,0 +1,17 @@
+{
+  "name": "jstack",
+  "version": "1.9.1",
+  "description": "jerrynim처럼 개발하는 방법. 질문으로 요구사항을 정하고 구현, 테스트, 코드 리뷰까지 맡기세요.",
+  "license": "MIT",
+  "keywords": [
+    "jstack",
+    "j-mode",
+    "workflow",
+    "principles",
+    "subagents",
+    "korean"
+  ],
+  "author": {
+    "name": "jerrynim"
+  }
+}

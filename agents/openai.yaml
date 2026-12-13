@@ -1,0 +1,7 @@
+interface:
+  display_name: "jstack"
+  short_description: "jerrynim처럼 개발하는 방법 · 기획부터 구현, 테스트, 리뷰까지"
+  default_prompt: "$jstack 기존 코드를 먼저 살피고, 내가 정할 문제만 모아서 물어봐 줘."
+
+policy:
+  allow_implicit_invocation: true
